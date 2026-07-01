@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "DishUp",
+    "slug": "dishup",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "dishup",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FDFDFD"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dishup.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "DishUp uses the camera so you can take a photo of your recipe.",
+        "NSPhotoLibraryUsageDescription": "DishUp needs access to your photos so you can pick a photo for your recipe."
+      }
+    },
+    "android": {
+      "package": "com.dishup.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FDFDFD"
+      },
+      "permissions": ["CAMERA", "READ_MEDIA_IMAGES"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "DishUp needs access to your photos so you can pick a photo for your recipe.",
+          "cameraPermission": "DishUp uses the camera so you can take a photo of your recipe."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#FDFDFD"
+        }
+      ]
+    ],
+    "extra": {
+      "router": {},
+      "apiBaseUrl": "http://192.168.1.126:8000"
+    }
+  }
+}
